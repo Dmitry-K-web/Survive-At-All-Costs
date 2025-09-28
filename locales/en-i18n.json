@@ -1,0 +1,131 @@
+{
+    "header": {
+        "logoLabel": "Logo",
+        "menu": {
+            "home": "Home",
+            "about": "About Game",
+            "features": "Game Features",
+            "systemReq": "System Requirements",
+            "quotes": "Reviews"
+        },
+        "switches": {
+            "langLabel": "Language switch"
+        },
+        "burgerMenu": {
+            "title": "Open menu",
+            "ariaLabel": "Open menu"
+        },
+        "mobileMenu": {
+            "home": "Home",
+            "about": "About Game",
+            "features": "Game Features",
+            "systemReq": "System Requirements",
+            "quotes": "Reviews"
+        }
+    },
+    "hero": {
+        "title": "Survive at all costs",
+        "subtitle": "Experience new social battle royale game",
+        "button": "Buy on Steam | $29.99",
+        "link": "The Story"
+    },
+    "about": {
+        "subtitle": "What is SOS?",
+        "title": "Social Battle Royale",
+        "text1": "In each round, <span class=\"about__info-text--bold\">you</span> and <span class=\"about__info-text--bold\">15</span> other contestants fight to escape from a deadly island filled with monsters. The twist is that only <span class=\"about__info-text--bold\">three</span> can survive. Will you escape alone, or will you need allies?",
+        "text2": "The right decisions can mean the difference between <span class=\"about__info-text--underline\">life and death</span>.",
+        "slide1": "Location showcase",
+        "slide2": "Location showcase",
+        "slide3": "Location showcase",
+        "slide4": "Location showcase"
+    },
+    "features": {
+        "subtitle": "What’s so special?",
+        "title": "Game Features",
+        "item1": {
+            "title": "Survive at all costs",
+            "text": "You have 30 minutes: find the relic, call for extraction, and secure one of the three seats on the rescue helicopter."
+        },
+        "item2": {
+            "title": "Impress the audience",
+            "text": "Win the crowd to stay alive and make a name for yourself."
+        },
+        "item3": {
+            "title": "Make allies and enemies",
+            "text": "Form temporary alliances, betray them, or hold out until the end to survive."
+        }
+    },
+    "systemReq": {
+        "subtitle": "Can my PC run this game?",
+        "title": "System Requirements",
+        "os": {
+            "title": "OS:",
+            "body": "Windows 10 64-bit"
+        },
+        "cpu": {
+            "title": "Processor:",
+            "body": "Intel Core i5-6600K or AMD Ryzen 3 1200"
+        },
+        "ram": {
+            "title": "Memory:",
+            "body": "8 GB RAM"
+        },
+        "storage": {
+            "title": "Storage:",
+            "body": "20 GB of free space"
+        },
+        "gpu": {
+            "title": "Graphics:",
+            "body": "NVIDIA GeForce GTX 970 / GTX 1650 or AMD Radeon RX 470, 4 GB VRAM"
+        }
+    },
+    "quotes": {
+        "subtitle": "What do people think?",
+        "title": "Press Reviews",
+        "description": "Our goal is to create a product and service that bring you joy and become a part of your everyday life. That’s why we continuously improve our solutions and carefully listen to your feedback to make them even better.",
+        "button": "Read more testimonials",
+        "items": [
+            {
+                "name": "Evan Lahti",
+                "position": "PC Gamer",
+                "text": "“One of the best games of the year for me.”",
+                "date": "October 18, 2024",
+                "imgAlt": "Photo of Evan Lahti"
+            },
+            {
+                "name": "Jada Griffin",
+                "position": "StopGame",
+                "text": "“The next big hit in streaming and survival games.”",
+                "date": "December 21, 2024",
+                "imgAlt": "Photo of Jada Griffin"
+            },
+            {
+                "name": "Aaron Williams",
+                "position": "IGN",
+                "text": "“Watching Snoop Dogg play the insanely fun ‘SOS’ is something else.”",
+                "date": "December 24, 2024",
+                "imgAlt": "Photo of Aaron Williams"
+            }
+        ]
+    },
+    "footer": {
+        "subtitle": "Want to stay updated?",
+        "title": "Subscribe to the newsletter",
+        "description": "Enter your e-mail and receive news, insights, and game updates directly to your inbox. No spam — only the most important stuff.",
+        "form": {
+            "label": "Enter e-mail and be the first in the game",
+            "placeholder": "Your e-mail",
+            "button": "Subscribe"
+        },
+        "rights": "© 2024 Outpost Games, Inc. All rights reserved",
+        "social": {
+            "facebook": "Follow us on Facebook",
+            "twitter": "Follow us on X (Twitter)",
+            "youtube": "Subscribe to our YouTube channel",
+            "twitch": "Watch us on Twitch"
+        },
+        "toast": {
+            "success": "Get ready for battle! You’ll be among the first."
+        }
+    }
+}

@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Survive At All Costs</title>
+  <script type="module" crossorigin src="./index.js"></script>
+  <link rel="stylesheet" crossorigin href="./index.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__inner container">
+      <a href="#" class="header__logo">
+        <img src="./images/logo.webp" alt="Логотип" class="header__logo-img" width="55" height="55"
+          data-i18n-attr-alt="header.logoLabel">
+      </a>
+
+
+      <nav class="header__navigation hidden-tablet">
+        <ul class="header__list">
+          <li class="header__list-item">
+            <a href="#hero" class="header__list-link" data-i18n="header.menu.home">Главная</a>
+          </li>
+          <li class="header__list-item">
+            <a href="#about" class="header__list-link" data-i18n="header.menu.about">Об игре</a>
+          </li>
+          <li class="header__list-item">
+            <a href="#features" class="header__list-link" data-i18n="header.menu.features">Особенности игры</a>
+          </li>
+          <li class="header__list-item">
+            <a href="#system-req" class="header__list-link" data-i18n="header.menu.systemReq">Системные требования</a>
+          </li>
+          <li class="header__list-item">
+            <a href="#quotes" class="header__list-link" data-i18n="header.menu.quotes">Отзывы</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__menu">
+        <div class="header__lang lang-change">
+          <label class="lang-change__item">
+            <span class="visually-hidden" data-i18n="header.switches.langLabel">Смена языка</span>
+            <input class="lang-change__checkbox visually-hidden" type="checkbox" data-lang-toggle>
+            <span class="lang-change__slider">
+              <span class="lang-change__icon">RU</span>
+              <span class="lang-change__icon">EN</span>
+            </span>
+          </label>
+        </div>
+        <div class="header__menu-line"></div>
+        <div class="header__markets markets-links hidden-tablet ">
+          <a href="https://www.xbox.com/en-US/games/store/SURVIVE_AT_ALL_COSTS/9P0XQZ818P8G/0210"
+            class="markets-links__item" target="_blank" title="Xbox store" aria-label="Xbox store">
+            <svg width="31" height="31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M10.551 3.158a22.246 22.246 0 014.56 2.444c.164.112.351.17.54.17a.964.964 0 00.539-.17 22.27 22.27 0 014.56-2.45.935.935 0 00.592-.879.925.925 0 00-.605-.867C17.57.205 13.732.205 10.57 1.406a.944.944 0 00-.018 1.752z"
+                fill="#FFB548" />
+              <path
+                d="M24.159 3.164a.94.94 0 00-1.004-.041 40.987 40.987 0 00-5.052 3.434.942.942 0 00-.064 1.412c3.32 3.16 7.921 12.847 8.977 17.3-2.288-3.867-7.393-12.969-10.731-16.08a.942.942 0 00-1.28 0C11.661 12.3 6.574 21.406 4.285 25.28c1.057-4.453 5.645-14.152 8.966-17.31a.933.933 0 00-.059-1.412A41.445 41.445 0 008.14 3.123a.941.941 0 00-1.003.04A14.992 14.992 0 00.624 15.507a14.85 14.85 0 003.661 9.775 14.897 14.897 0 0011.36 5.228c4.395 0 8.537-1.905 11.371-5.233a14.849 14.849 0 003.65-9.77 15 15 0 00-6.507-12.342z"
+                fill="#FFB548" />
+            </svg></a>
+          <a href="https://store.steampowered.com/app/528084/SURVIVE_AT_ALL_COSTS/" class="markets-links__item"
+            target="_blank" title="Steam" aria-label="Steam">
+            <svg width="31" height="31" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M15.775 30.509c8.319 0 15.062-6.716 15.062-15 0-8.284-6.743-15-15.062-15-8.32 0-15.063 6.716-15.063 15 0 1.528.23 3.003.656 4.392.108.02.284.064.54.139l-.4-6.273c0-.115.195-.17.374-.221.097-.028.19-.054.244-.088.145-.092 3.137.996 3.296 1.068l3.826 1.724a4.932 4.932 0 013.332-.703l3.477-4.222c.043-3.37 2.803-6.084 6.198-6.089 3.172.034 5.801 2.44 6.102 5.574.32 3.389-2.18 6.393-5.589 6.715l-5.791 4.116a5.121 5.121 0 01-3.405 3.87c-2.687.905-5.607-.53-6.513-3.206l-2.014-.664c-.15-.048-2.891-1.183-3.634-1.6a15.063 15.063 0 0014.364 10.468zm9.58-19.112a3.09 3.09 0 01-3.1 3.081 3.09 3.09 0 01-3.099-3.08 3.09 3.09 0 013.1-3.081 3.09 3.09 0 013.099 3.08zm-1.031 0a2.062 2.062 0 01-2.068 2.056 2.062 2.062 0 01-2.068-2.056c0-1.135.926-2.055 2.068-2.055s2.068.92 2.068 2.055zM10.58 23.412c.417.202.877.308 1.342.308.353 0 .697-.058 1.036-.168a3.074 3.074 0 00.33-5.685.518.518 0 00-.693.236.512.512 0 00.237.688 2.045 2.045 0 01.988 2.816 2.07 2.07 0 01-2.784.88.518.518 0 00-.693.237.512.512 0 00.237.688z"
+                fill="#FFB548" />
+            </svg></a>
+        </div>
+
+        <button class="header__burger-button burger-button visible-tablet" type="button" title="Открыть меню"
+          aria-label="Открыть меню" data-i18n-attr-title="header.burgerMenu.title"
+          data-i18n-attr-aria-label="header.burgerMenu.ariaLabel">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="header__mobile-menu mobile-menu visible-tablet">
+        <div class="mobile-menu__inner container">
+          <ul class="mobile-menu__list">
+            <li class="mobile-menu__list-item">
+              <a href="#hero" class="mobile-menu__list-link" data-i18n="header.mobileMenu.home">Главная</a>
+            </li>
+            <li class="mobile-menu__list-item">
+              <a href="#about" class="mobile-menu__list-link" data-i18n="header.mobileMenu.about">Об игре</a>
+            </li>
+            <li class="mobile-menu__list-item">
+              <a href="#features" class="mobile-menu__list-link" data-i18n="header.mobileMenu.features">Особенности
+                игры</a>
+            </li>
+            <li class="mobile-menu__list-item">
+              <a href="#system-req" class="mobile-menu__list-link" data-i18n="header.mobileMenu.systemReq">Системные
+                требования</a>
+            </li>
+            <li class="mobile-menu__list-item">
+              <a href="#quotes" class="mobile-menu__list-link" data-i18n="header.mobileMenu.quotes">Отзывы</a>
+            </li>
+          </ul>
+          <div class="mobile-menu__markets markets-links">
+            <a href="https://www.xbox.com/en-US/games/store/SURVIVE_AT_ALL_COSTS/9P0XQZ818P8G/0210"
+              class="markets-links__item" target="_blank" title="Xbox store" aria-label="Xbox store">
+              <svg width="31" height="31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10.551 3.158a22.246 22.246 0 014.56 2.444c.164.112.351.17.54.17a.964.964 0 00.539-.17 22.27 22.27 0 014.56-2.45.935.935 0 00.592-.879.925.925 0 00-.605-.867C17.57.205 13.732.205 10.57 1.406a.944.944 0 00-.018 1.752z"
+                  fill="#FFB548" />
+                <path
+                  d="M24.159 3.164a.94.94 0 00-1.004-.041 40.987 40.987 0 00-5.052 3.434.942.942 0 00-.064 1.412c3.32 3.16 7.921 12.847 8.977 17.3-2.288-3.867-7.393-12.969-10.731-16.08a.942.942 0 00-1.28 0C11.661 12.3 6.574 21.406 4.285 25.28c1.057-4.453 5.645-14.152 8.966-17.31a.933.933 0 00-.059-1.412A41.445 41.445 0 008.14 3.123a.941.941 0 00-1.003.04A14.992 14.992 0 00.624 15.507a14.85 14.85 0 003.661 9.775 14.897 14.897 0 0011.36 5.228c4.395 0 8.537-1.905 11.371-5.233a14.849 14.849 0 003.65-9.77 15 15 0 00-6.507-12.342z"
+                  fill="#FFB548" />
+              </svg></a>
+            <a href="https://store.steampowered.com/app/528084/SURVIVE_AT_ALL_COSTS/" class="markets-links__item"
+              target="_blank" title="Steam" aria-label="Steam">
+              <svg width="31" height="31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M15.775 30.509c8.319 0 15.062-6.716 15.062-15 0-8.284-6.743-15-15.062-15-8.32 0-15.063 6.716-15.063 15 0 1.528.23 3.003.656 4.392.108.02.284.064.54.139l-.4-6.273c0-.115.195-.17.374-.221.097-.028.19-.054.244-.088.145-.092 3.137.996 3.296 1.068l3.826 1.724a4.932 4.932 0 013.332-.703l3.477-4.222c.043-3.37 2.803-6.084 6.198-6.089 3.172.034 5.801 2.44 6.102 5.574.32 3.389-2.18 6.393-5.589 6.715l-5.791 4.116a5.121 5.121 0 01-3.405 3.87c-2.687.905-5.607-.53-6.513-3.206l-2.014-.664c-.15-.048-2.891-1.183-3.634-1.6a15.063 15.063 0 0014.364 10.468zm9.58-19.112a3.09 3.09 0 01-3.1 3.081 3.09 3.09 0 01-3.099-3.08 3.09 3.09 0 013.1-3.081 3.09 3.09 0 013.099 3.08zm-1.031 0a2.062 2.062 0 01-2.068 2.056 2.062 2.062 0 01-2.068-2.056c0-1.135.926-2.055 2.068-2.055s2.068.92 2.068 2.055zM10.58 23.412c.417.202.877.308 1.342.308.353 0 .697-.058 1.036-.168a3.074 3.074 0 00.33-5.685.518.518 0 00-.693.236.512.512 0 00.237.688 2.045 2.045 0 01.988 2.816 2.07 2.07 0 01-2.784.88.518.518 0 00-.693.237.512.512 0 00.237.688z"
+                  fill="#FFB548" />
+              </svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="hero page-section" id="hero" style="background-image: url(images/first-bg.jpg);">
+      <div class="hero__inner page-section__inner  container">
+        <div class="hero__info">
+          <h1 class="hero__title h2" data-i18n="hero.title">Выжить любой ценой</h1>
+          <p class="hero__subtitle h4" data-i18n="hero.subtitle">Окунись в новую социальную королевскую битву</p>
+          <a href="https://store.steampowered.com/app/528084/SURVIVE_AT_ALL_COSTS/" class="hero__button button"
+            target="_blank" data-i18n="hero.button">
+            Купить в Steam | $29.99
+          </a>
+        </div>
+        <div class="hero__link-wrapper">
+          <a href="#about" class="hero__link">
+            <span data-i18n="hero.link">История</span>
+            <span>
+              <svg width="23" height="11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21.579 1.834H1.324l10.014 8.169 10.24-8.17z" stroke="#fff" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about page-section" id="about" style="background-image: url(images/about-bg.jpg);">
+      <div class="about__inner container page-section__inner">
+        <div class="about__info">
+          <header class="page-section__header about__header">
+            <p class="page-section__header-subtitle h4" data-i18n="about.subtitle">
+              Что представляет собой SOS?
+            </p>
+            <h2 class="page-section__header-title" data-i18n="about.title">
+              Социальная королевская битва
+            </h2>
+          </header>
+          <div class="about__info-text">
+            <p data-i18n="about.text1">
+              В каждом раунде <span class="about__info-text--bold">вы</span> и ещё
+              <span class="about__info-text--bold">15</span> участников сражаетесь за побег с
+              смертельного острова, наполненного монстрами. Хитрость в том, что выжить могут лишь
+              <span class="about__info-text--bold">трое</span>.
+              Сможете ли вы спастись в одиночку или придётся завести союзников?
+            </p>
+            <p data-i18n="about.text2">
+              Правильные решения могут стать разницей между
+              <span class="about__info-text--underline">жизнью и смертью</span>.
+            </p>
+          </div>
+        </div>
+        <div class="about__slider swiper slider">
+          <div class="slider__wrapper swiper-wrapper">
+            <div class="slider__slide swiper-slide"><img class="slider__slide-img" src="./images/slide1.webp"
+                alt="Демонстрация локаций" width="500" height="630" loading="lazy" data-i18n-attr-alt="about.slide1">
+            </div>
+            <div class="slider__slide swiper-slide"><img class="slider__slide-img" src="./images/slide2.webp"
+                alt="Демонстрация локаций" width="500" height="630" loading="lazy" data-i18n-attr-alt="about.slide2">
+            </div>
+            <div class="slider__slide swiper-slide"><img class="slider__slide-img" src="./images/slide3.webp"
+                alt="Демонстрация локаций" width="500" height="630" loading="lazy" data-i18n-attr-alt="about.slide3">
+            </div>
+            <div class="slider__slide swiper-slide"><img class="slider__slide-img" src="./images/slide4.webp"
+                alt="Демонстрация локаций" width="500" height="630" loading="lazy" data-i18n-attr-alt="about.slide4">
+            </div>
+          </div>
+          <div class="slider__pagination swiper-pagination"></div>
+          <div class="slider__button-prev swiper-button-prev"><svg width="18" height="38" viewBox="0 0 18 38"
+              fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.82153 1.95628L1.82153 36.0297L15.5642 19.1837L1.82153 1.95628Z" stroke="white"
+                stroke-width="3.36454" stroke-linecap="round" stroke-linejoin="round" />
+            </svg></div>
+          <div class="slider__button-next swiper-button-next"> <svg width="18" height="38" viewBox="0 0 18 38"
+              fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.82153 1.95628L1.82153 36.0297L15.5642 19.1837L1.82153 1.95628Z" stroke="white"
+                stroke-width="3.36454" stroke-linecap="round" stroke-linejoin="round" />
+            </svg></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features page-section " id="features" style="background-image: url(images/features-bg.jpg);">
+      <div class="features__inner container page-section__inner">
+        <div class="features__box">
+
+          <header class="features__header page-section__header">
+            <p class="page-section__header-subtitle h4" data-i18n="features.subtitle">
+              Почему это стоит внимания?
+            </p>
+            <h2 class="page-section__header-title" data-i18n="features.title">
+              Особенности игры
+            </h2>
+          </header>
+
+          <ul class="features__list feature-accordeon">
+            <li class="feature-accordeon__item open">
+              <button class="feature-accordeon__toggle h3" data-i18n="features.item1.title">
+                Выжить любой ценой
+              </button>
+              <div class="feature-accordeon__content">
+                <p data-i18n="features.item1.text">
+                  У тебя есть 30 минут: найди реликвию, вызови эвакуацию и займи одно из трёх мест в спасательном
+                  вертолёте.
+                </p>
+              </div>
+            </li>
+            <li class="feature-accordeon__item">
+              <button class="feature-accordeon__toggle h3" data-i18n="features.item2.title">
+                Впечатли зрителей
+              </button>
+              <div class="feature-accordeon__content">
+                <p data-i18n="features.item2.text">
+                  Покори публику, чтобы остаться в живых и заработать имя.
+                </p>
+              </div>
+            </li>
+            <li class="feature-accordeon__item">
+              <button class="feature-accordeon__toggle h3" data-i18n="features.item3.title">
+                Заводи союзников и врагов
+              </button>
+              <div class="feature-accordeon__content">
+                <p data-i18n="features.item3.text">
+                  Заключай временные союзы, предавай или держись до конца, чтобы выжить.
+                </p>
+              </div>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="system-req page-section" id="system-req" style="background-image: url(images/system-req-bg.jpg);">
+      <div class="system-req__inner container page-section__inner">
+        <header class="page-section__header system-req__header">
+          <p class="page-section__header-subtitle h4" data-i18n="systemReq.subtitle">
+            Сможет ли мой компьютер запустить эту игру?
+          </p>
+          <h2 class="page-section__header-title" data-i18n="systemReq.title">
+            Системные требования
+          </h2>
+        </header>
+        <dl class="system-req__table sys-table">
+          <div class="sys-table__item">
+            <dt class="sys-table__item-title h4" data-i18n="systemReq.os.title">ОС:</dt>
+            <dd class="sys-table__item-body" data-i18n="systemReq.os.body">Windows 10 64-bit</dd>
+          </div>
+
+          <div class="sys-table__item">
+            <dt class="sys-table__item-title h4" data-i18n="systemReq.cpu.title">Процессор:</dt>
+            <dd class="sys-table__item-body" data-i18n="systemReq.cpu.body">Intel Core i5-6600K или AMD Ryzen 3 1200
+            </dd>
+          </div>
+
+          <div class="sys-table__item">
+            <dt class="sys-table__item-title h4" data-i18n="systemReq.ram.title">Оперативная память:</dt>
+            <dd class="sys-table__item-body" data-i18n="systemReq.ram.body">8 GB RAM</dd>
+          </div>
+
+          <div class="sys-table__item">
+            <dt class="sys-table__item-title h4" data-i18n="systemReq.storage.title">Место на диске:</dt>
+            <dd class="sys-table__item-body" data-i18n="systemReq.storage.body">20 GB свободного пространства</dd>
+          </div>
+
+          <div class="sys-table__item">
+            <dt class="sys-table__item-title h4" data-i18n="systemReq.gpu.title">Видеокарта:</dt>
+            <dd class="sys-table__item-body" data-i18n="systemReq.gpu.body">
+              NVIDIA GeForce GTX 970 / GTX 1650 или AMD Radeon RX 470, 4 GB VRAM
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="quotes page-section" id="quotes" style="background-image: url(images/quotes-bg.jpg);">
+      <div class="quotes__inner container page-section__inner">
+        <div class="quotes__info">
+          <header class="page-section__header quotes__header">
+            <p class="page-section__header-subtitle h4" data-i18n="quotes.subtitle">Что думают люди?</p>
+            <h2 class="page-section__header-title" data-i18n="quotes.title">Отзывы прессы</h2>
+          </header>
+          <div class="quotes__info-text">
+            <p data-i18n="quotes.description">Наша цель — создавать продукт и сервис, которые будут приносить вам
+              удовольствие и становиться частью
+              каждого дня.
+              Поэтому мы непрерывно улучшаем наши решения и внимательно прислушиваемся к вашим отзывам, чтобы делать их
+              ещё лучше.</p>
+          </div>
+          <a href="https://www.metacritic.com/" class="quotes__button button" target="_blank"
+            data-i18n="quotes.button">Смотреть все
+            отзывы</a>
+        </div>
+        <ul class="quotes__list">
+          <li class="quotes__item quotes-card">
+            <div class="quotes-card__header">
+              <img src="./images/author1.webp" alt="Фото Эвана Лахти" class="quotes-card__img" width="62" height="62"
+                loading="lazy" data-i18n-attr-alt="quotes.items.0.imgAlt">
+              <div class="quotes-card__author">
+                <p class="quotes-card__author-name h4" data-i18n="quotes.items.0.name">Эван Лахти</p>
+                <p class="quotes-card__author-position" data-i18n="quotes.items.0.position">PC Gamer</p>
+              </div>
+              <a href="https://x.com/pcgamer" class="quotes-card__link" target="_blank">
+                <svg width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path opacity="0.3"
+                    d="M18.3981 2.41449C17.7231 2.70013 17.0072 2.88765 16.2741 2.97084C17.0365 2.53297 17.623 1.84099 17.899 1.01526C17.1731 1.42694 16.3789 1.71699 15.5508 1.87286C14.8519 1.15947 13.8744 0.755389 12.8519 0.757085C10.8105 0.757085 9.15361 2.33909 9.15361 4.29061C9.15361 4.5679 9.18627 4.83816 9.25021 5.09623C6.17639 4.94862 3.45216 3.54236 1.62787 1.404C1.30934 1.92529 1.12764 2.53297 1.12764 3.18076C1.12764 4.40623 1.78024 5.48805 2.77231 6.12188C2.18494 6.10468 1.61046 5.95309 1.09706 5.67983V5.7249C1.09706 7.43659 2.37189 8.86495 4.06278 9.19027C3.5182 9.3312 2.94722 9.35187 2.39305 9.25072C2.86384 10.6549 4.22998 11.6764 5.8475 11.7061C4.5821 12.6524 2.98781 13.2184 1.25483 13.2184C0.960153 13.2181 0.66574 13.2015 0.373047 13.1689C2.00943 14.1713 3.95365 14.7571 6.04185 14.7571C12.8438 14.7571 16.5627 9.37118 16.5627 4.70056C16.5627 4.54779 16.5627 4.39502 16.5513 4.24335C17.2749 3.74295 17.8998 3.12372 18.3969 2.41449H18.3981Z"
+                    fill="white" />
+                </svg>
+              </a>
+            </div>
+            <div class="quotes-card__body">
+              <p data-i18n="quotes.items.0.text">“Одна из лучших игр для меня в этом году.”</p>
+              <time datetime="2024-10-18" data-i18n="quotes.items.0.date">Октябрь 18, 2024</time>
+            </div>
+          </li>
+          <li class="quotes__item quotes-card">
+            <div class="quotes-card__header">
+              <img src="./images/author2.webp" alt="Фото Джады Гриффин" class="quotes-card__img" width="62" height="62"
+                loading="lazy" data-i18n-attr-alt="quotes.items.1.imgAlt">
+              <div class="quotes-card__author">
+                <p class="quotes-card__author-name h4" data-i18n="quotes.items.1.name">Джада Гриффин</p>
+                <p class="quotes-card__author-position" data-i18n="quotes.items.1.position">StopGame</p>
+              </div>
+              <a href="https://x.com/stopgameru?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
+                class="quotes-card__link" target="_blank">
+                <svg width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path opacity="0.3"
+                    d="M18.3981 2.41449C17.7231 2.70013 17.0072 2.88765 16.2741 2.97084C17.0365 2.53297 17.623 1.84099 17.899 1.01526C17.1731 1.42694 16.3789 1.71699 15.5508 1.87286C14.8519 1.15947 13.8744 0.755389 12.8519 0.757085C10.8105 0.757085 9.15361 2.33909 9.15361 4.29061C9.15361 4.5679 9.18627 4.83816 9.25021 5.09623C6.17639 4.94862 3.45216 3.54236 1.62787 1.404C1.30934 1.92529 1.12764 2.53297 1.12764 3.18076C1.12764 4.40623 1.78024 5.48805 2.77231 6.12188C2.18494 6.10468 1.61046 5.95309 1.09706 5.67983V5.7249C1.09706 7.43659 2.37189 8.86495 4.06278 9.19027C3.5182 9.3312 2.94722 9.35187 2.39305 9.25072C2.86384 10.6549 4.22998 11.6764 5.8475 11.7061C4.5821 12.6524 2.98781 13.2184 1.25483 13.2184C0.960153 13.2181 0.66574 13.2015 0.373047 13.1689C2.00943 14.1713 3.95365 14.7571 6.04185 14.7571C12.8438 14.7571 16.5627 9.37118 16.5627 4.70056C16.5627 4.54779 16.5627 4.39502 16.5513 4.24335C17.2749 3.74295 17.8998 3.12372 18.3969 2.41449H18.3981Z"
+                    fill="white" />
+                </svg>
+              </a>
+            </div>
+            <div class="quotes-card__body">
+              <p data-i18n="quotes.items.1.text">“Следующий большой хит в мире стриминга и игр на выживание.”</p>
+              <time datetime="2024-12-21" data-i18n="quotes.items.1.date">Декабрь 21, 2024</time>
+            </div>
+          </li>
+          <li class="quotes__item quotes-card">
+            <div class="quotes-card__header">
+              <img src="./images/author3.webp" alt="Фото Аарона Уильямс" class="quotes-card__img" width="62" height="62"
+                loading="lazy" data-i18n-attr-alt="quotes.items.2.imgAlt">
+              <div class="quotes-card__author">
+                <p class="quotes-card__author-name h4" data-i18n="quotes.items.2.name">Аарон Уильямс</p>
+                <p class="quotes-card__author-position" data-i18n="quotes.items.2.position">IGN</p>
+              </div>
+              <a href="https://x.com/ign?" class="quotes-card__link" target="_blank">
+                <svg width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path opacity="0.3"
+                    d="M18.3981 2.41449C17.7231 2.70013 17.0072 2.88765 16.2741 2.97084C17.0365 2.53297 17.623 1.84099 17.899 1.01526C17.1731 1.42694 16.3789 1.71699 15.5508 1.87286C14.8519 1.15947 13.8744 0.755389 12.8519 0.757085C10.8105 0.757085 9.15361 2.33909 9.15361 4.29061C9.15361 4.5679 9.18627 4.83816 9.25021 5.09623C6.17639 4.94862 3.45216 3.54236 1.62787 1.404C1.30934 1.92529 1.12764 2.53297 1.12764 3.18076C1.12764 4.40623 1.78024 5.48805 2.77231 6.12188C2.18494 6.10468 1.61046 5.95309 1.09706 5.67983V5.7249C1.09706 7.43659 2.37189 8.86495 4.06278 9.19027C3.5182 9.3312 2.94722 9.35187 2.39305 9.25072C2.86384 10.6549 4.22998 11.6764 5.8475 11.7061C4.5821 12.6524 2.98781 13.2184 1.25483 13.2184C0.960153 13.2181 0.66574 13.2015 0.373047 13.1689C2.00943 14.1713 3.95365 14.7571 6.04185 14.7571C12.8438 14.7571 16.5627 9.37118 16.5627 4.70056C16.5627 4.54779 16.5627 4.39502 16.5513 4.24335C17.2749 3.74295 17.8998 3.12372 18.3969 2.41449H18.3981Z"
+                    fill="white" />
+                </svg>
+              </a>
+            </div>
+            <div class="quotes-card__body">
+              <p data-i18n="quotes.items.2.text">“Смотреть, как Снуп Догг играет в безумно весёлую ‘SOS’, — это нечто.”
+              </p>
+              <time datetime="2024-12-24" data-i18n="quotes.items.2.date">Декабрь 24, 2024</time>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer page-section">
+    <div class="footer__inner container page-section__inner" style="background-image: url(images/footer-bg.jpg);">
+      <div class="footer__body">
+        <div class="page-section__header footer__header">
+          <p class="page-section__header-subtitle h4" data-i18n="footer.subtitle">Хотите следить за обновлениями?</p>
+          <h2 class="page-section__header-title" data-i18n="footer.title">Подпишись на рассылку</h2>
+        </div>
+        <div class="footer__body-text">
+          <p data-i18n="footer.description">
+            Введи свой e-mail и получай новости, инсайды и обновления игры прямо на почту.
+            Никакого спама — только самое важное.
+          </p>
+        </div>
+        <form class="footer__form subscribe-form">
+          <div class="subscribe-form__body">
+            <label class="subscribe-form__label" for="email" data-i18n="footer.form.label">Введи e-mail и будь первым в
+              игре</label>
+            <input type="email" class="subscribe-form__input" id="email" placeholder="Ваш e-mail"
+              data-i18n-attr-placeholder="footer.form.placeholder" required>
+          </div>
+          <button class="subscribe-form__button button" type="submit"
+            data-i18n="footer.form.button">Подписаться</button>
+        </form>
+      </div>
+      <div class="footer__extra">
+        <div class="footer__extra-rights" data-i18n="footer.rights">
+          <p>© 2024 Outpost Games, Inc. Все права защищены</p>
+        </div>
+        <ul class="footer__soc1al">
+          <li class="footer__soc1al-item">
+            <a href="https://www.facebook.com/" class="footer__soc1al-link footer__soc1al-link--facebook"
+              target="_blank" title="Facebook" aria-label="Facebook"><svg width="10" height="20" viewBox="0 0 10 20"
+                fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M6.65382 19.1726H2.56282V9.67859H0.517822V6.40559H2.56282V4.44159C2.56282 1.77259 3.71782 0.183594 6.99582 0.183594H9.72582V3.45659H8.02082C6.74282 3.45659 6.65882 3.91459 6.65882 4.76859L6.65382 6.40559H9.74582L9.38382 9.67859H6.65382V19.1726Z"
+                  fill="white" />
+              </svg></a>
+          </li>
+          <li class="footer__soc1al-item">
+            <a href="https://x.com/" class="footer__soc1al-link footer__soc1al-link--twiter" target="_blank"
+              title="Twitter" aria-label="Twitter"><svg width="22" height="17" viewBox="0 0 22 17" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M21.2138 2.42967C20.4408 2.75167 19.6098 2.96667 18.7388 3.06467C19.6288 2.56467 20.3118 1.77267 20.6338 0.830668C19.7998 1.29267 18.8778 1.62867 17.8958 1.81067C17.1108 1.02467 15.9898 0.534668 14.7508 0.534668C12.3708 0.534668 10.4398 2.34367 10.4398 4.57367C10.4398 4.89067 10.4778 5.19967 10.5518 5.49467C6.96981 5.32567 3.79381 3.71767 1.66781 1.27467C1.29681 1.87167 1.08481 2.56467 1.08481 3.30567C1.08481 4.70567 1.84581 5.94367 3.00181 6.66767C2.29581 6.64567 1.63181 6.46467 1.04981 6.16167C1.04981 6.17967 1.04981 6.19467 1.04981 6.21367C1.04981 8.17067 2.53481 9.80267 4.50681 10.1737C4.14581 10.2657 3.76381 10.3137 3.37181 10.3137C3.09381 10.3137 2.82381 10.2897 2.56081 10.2437C3.10881 11.8467 4.70081 13.0157 6.58681 13.0487C5.11181 14.1317 3.25381 14.7767 1.23381 14.7767C0.885811 14.7767 0.542811 14.7577 0.205811 14.7207C2.11281 15.8657 4.37881 16.5357 6.81281 16.5357C14.7408 16.5357 19.0758 10.3797 19.0758 5.04267C19.0758 4.86667 19.0708 4.69367 19.0628 4.51967C19.9048 3.94967 20.6358 3.23867 21.2138 2.42967Z"
+                  fill="white" />
+              </svg></a>
+          </li>
+          <li class="footer__soc1al-item">
+            <a href="https://www.youtube.com/" class="footer__soc1al-link footer__soc1al-link--youtube" target="_blank"
+              title="YouTube" aria-label="YouTube"><svg width="26" height="19" viewBox="0 0 26 19" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M20.61 0.183594H5.98961C3.12627 0.183594 0.799805 2.55085 0.799805 5.4644V12.8973C0.799805 15.8163 3.12627 18.1781 5.98961 18.1781H20.6046C23.4733 18.1781 25.7944 15.8108 25.7944 12.8973V5.4644C25.7998 2.55085 23.4733 0.183594 20.61 0.183594ZM17.0959 9.54779L10.2575 12.8642C10.0731 12.9524 9.86705 12.82 9.86705 12.6103V5.7679C9.86705 5.55821 10.084 5.42578 10.2629 5.51958L17.1013 9.04564C17.3074 9.15048 17.302 9.44846 17.0959 9.54779Z"
+                  fill="white" />
+              </svg></a>
+          </li>
+          <li class="footer__soc1al-item">
+            <a href="https://www.twitch.tv/" class="footer__soc1al-link footer__soc1al-link--twitch" target="_blank"
+              title="Twitch" aria-label="Twitch"><svg width="20" height="19" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M19.96 13.625V.68H2.94L.81 2.977v12.11h5.32v3.758h2.34l2.553-2.714h6.383l2.553-2.506zm-12.553-.209H4.003A.423.423 0 013.577 13V2.769c0-.23.192-.418.426-.418H17.62c.234 0 .425.188.425.417v7.934a.41.41 0 01-.122.298l-2.34 2.296a.435.435 0 01-.304.12h-3.91L8.073 15.64a.43.43 0 01-.436.026.412.412 0 01-.23-.37v-1.88z"
+                  fill="#fff" />
+                <path d="M13.79 9.763V5.587h-1.702v4.176h1.702zm-4.255 0V5.587H7.833v4.176h1.702z" fill="#fff" />
+              </svg></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <div id="toast" class="toast" data-i18n="footer.toast.success"></div>
+</body>
+
+</html>
