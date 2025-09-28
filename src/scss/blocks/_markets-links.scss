@@ -1,0 +1,14 @@
+@use '../helpers' as *;
+
+.markets-links {
+    display: flex;
+    column-gap: rem(20);
+
+    &__item {
+        @include hover {
+            svg path {
+                fill: var(--color-white);
+            }
+        }
+    }
+}

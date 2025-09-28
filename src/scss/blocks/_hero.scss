@@ -1,0 +1,54 @@
+@use '../helpers' as *;
+
+.hero {
+
+
+
+    &__inner {
+        @include flex-center;
+        flex-direction: column;
+        position: relative;
+
+    }
+
+    &__info {
+        @include flex-center;
+        flex-direction: column;
+        text-align: center;
+        position: absolute;
+        top: 30%;
+        padding-inline: rem(10);
+    }
+
+    &__title {
+        margin-bottom: rem(10);
+    }
+
+    &__subtitle {
+        margin-bottom: rem(30);
+    }
+
+    &__button {}
+
+    &__link-wrapper {
+        position: absolute;
+        bottom: 5%;
+    }
+
+    &__link {
+        @include flex-center;
+        flex-direction: column;
+        font-weight: 700;
+        @include fluid-text(16, 12);
+        text-transform: uppercase;
+        padding: rem(10);
+
+        @include hover {
+            color: var(--color-yellow);
+
+            svg path {
+                stroke: var(--color-yellow);
+            }
+        }
+    }
+}

@@ -1,0 +1,49 @@
+@use '../helpers' as *;
+
+
+.lang-change {
+    font-weight: 700;
+    @include fluid-text(16);
+    text-transform: uppercase;
+    transition-duration: var(--transition-duration);
+
+    &__slider {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        width: 50px;
+        height: 40px;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    &__icon {
+        position: absolute;
+        inset: 0;
+        @include flex-center;
+        transform: translateY(100%);
+        transition-duration: var(--transition-duration);
+
+        @include hover {
+            color: var(--color-yellow);
+        }
+
+        &--active {
+            transform: translateY(0%);
+        }
+    }
+
+    // Когда чекбокс активен
+    &__checkbox:checked+.lang-change__slider {
+        .lang-change__icon--active {
+            transform: translateY(0%);
+
+        }
+
+        .lang-change__icon:not(.lang-change__icon--active) {
+            transform: translateY(-100%);
+
+        }
+    }
+
+}

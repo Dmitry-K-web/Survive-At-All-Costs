@@ -1,0 +1,44 @@
+@use '../helpers' as *;
+
+.mobile-menu {
+    background-color: rgba(var(--color-black-rgb) / 0.95);
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    z-index: 50;
+    padding-block: rem(30);
+    transform: translateY(-100%);
+    transition: .6s;
+
+    &.open {
+        transform: translateY(0);
+    }
+
+    &__inner {
+        padding-block: rem(20);
+        @include flex-center();
+        flex-direction: column;
+        row-gap: rem(40);
+        height: 100%;
+        overflow-y: scroll;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: rem(25);
+    }
+
+    &__list-item {
+        font-weight: 700;
+        font-size: rem(18);
+        text-transform: uppercase;
+    }
+
+    &__list-link {}
+
+    &__markets {}
+}

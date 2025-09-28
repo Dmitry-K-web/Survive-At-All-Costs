@@ -1,0 +1,41 @@
+@use '../helpers' as *;
+
+.sys-table {
+    max-width: rem(580);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-right: rem(1) solid var(--color-grey);
+    border-bottom: rem(1) solid var(--color-grey);
+    background-color: rgba(var(--color-black-rgb) / 0.7);
+    position: relative;
+
+    &::after {
+        content: '';
+        position: absolute;
+        clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%);
+        border: rem(1) solid var(--color-grey);
+        width: rem(70);
+        height: rem(10);
+        bottom: rem(-1);
+        left: 10%;
+        background-color: var(--color-yellow);
+    }
+
+    &__item {
+        border-left: rem(1) solid var(--color-grey);
+        border-top: rem(1) solid var(--color-grey);
+        padding: 1em 1em 1.4em;
+
+        &:last-child {
+            grid-column: span 2;
+
+        }
+    }
+
+    &__item-title {
+        color: var(--color-yellow);
+        padding-bottom: 0.5em;
+    }
+
+    &__item-body {}
+}

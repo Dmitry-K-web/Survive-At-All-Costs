@@ -1,0 +1,58 @@
+@use '../helpers' as *;
+
+.subscribe-form {
+    display: flex;
+    justify-content: space-between;
+    gap: rem(30);
+
+    @include mobile {
+        flex-direction: column;
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        row-gap: rem(10);
+    }
+
+    &__label {
+        color: var(--color-yellow);
+    }
+
+    &__input {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: rem(18);
+        color: var(--color-yellow);
+        border: rem(1) solid var(--color-white);
+        padding: rem(5) rem(10);
+        border-radius: var(--border-radius-2);
+        outline: none;
+        background: rgba(255, 255, 255, 0.08);
+
+
+        &:focus {
+            border: rem(1) solid var(--color-yellow);
+
+
+            &::placeholder {
+                opacity: 0.5;
+            }
+        }
+
+        &::placeholder {
+            font-weight: inherit;
+            font-weight: inherit;
+            font-size: inherit;
+            color: var(--color-white);
+
+        }
+    }
+
+    &__button {
+        @include mobile {
+            max-width: 100%;
+        }
+    }
+}

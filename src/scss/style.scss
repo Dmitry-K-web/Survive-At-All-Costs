@@ -1,0 +1,38 @@
+@use 'reset';
+@use 'fonts';
+@use 'vars';
+@use 'utils';
+@use 'global';
+
+
+
+@use 'blocks/header';
+@use 'blocks/lang-change';
+@use 'blocks/markets-links';
+@use 'blocks/burger-button';
+@use 'blocks/mobile-menu';
+
+@use 'blocks/page-section';
+
+@use 'blocks/hero';
+@use 'blocks/button';
+
+@use 'blocks/about';
+@use 'blocks/slider-swiper';
+
+@use 'blocks/features';
+@use 'blocks/feature-accordeon';
+
+@use 'blocks/system-req';
+@use 'blocks/sys-table';
+
+@use 'blocks/quotes';
+@use 'blocks/quotes-card';
+
+@use 'blocks/footer';
+@use 'blocks/subscribe-form';
+@use 'blocks/toast';
+@import '../../node_modules/swiper/swiper.min.css';
+@import '../../node_modules/swiper/modules/navigation.min.css';
+@import '../../node_modules/swiper/modules/pagination.min.css';
+@import '../../node_modules/swiper/modules/effect-cards.min.css';

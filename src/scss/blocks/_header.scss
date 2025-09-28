@@ -1,0 +1,86 @@
+@use '../helpers' as *;
+
+
+.header {
+    position: fixed;
+    width: 100%;
+    padding-block: rem(20);
+    top: 0;
+    z-index: 5;
+    transition-duration: var(--transition-duration);
+
+    &::before {
+        transition-duration: var(--transition-duration);
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(var(--color-black-rgb) / 0);
+        backdrop-filter: blur(0px);
+        z-index: -1;
+    }
+
+    &--scrolled {
+        padding-block: rem(10);
+
+        &::before {
+            background-color: rgba(var(--color-black-rgb) / 0.7);
+            backdrop-filter: blur(6px);
+        }
+
+
+
+    }
+
+    &__inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__logo {
+        @include hover {
+            opacity: 0.7;
+        }
+    }
+
+    &__logo-img {}
+
+    &__navigation {}
+
+    &__list {
+        display: flex;
+        column-gap: rem(30);
+    }
+
+    &__list-item {}
+
+    &__list-link {
+        font-weight: 700;
+        @include fluid-text(16, 12);
+        text-transform: uppercase;
+
+        @include hover {
+            color: var(--color-yellow);
+        }
+    }
+
+    &__menu {
+        display: flex;
+        column-gap: rem(25);
+        align-items: center;
+    }
+
+    &__menu-line {
+        align-self: stretch;
+        background-color: var(--color-white);
+        width: rem(1);
+    }
+
+    &__lang {}
+
+    &__markets {}
+
+    &__burger-button {}
+
+    &__mobile-menu {}
+}

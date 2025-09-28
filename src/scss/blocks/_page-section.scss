@@ -1,0 +1,23 @@
+@use '../helpers' as *;
+
+.page-section {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+
+    &__inner {
+        min-height: max(600px, 100vh);
+        padding-block: rem(95) rem(50);
+    }
+
+    &__header {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(10);
+    }
+
+    &__header-subtitle {}
+
+    &__header-title {}
+}

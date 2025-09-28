@@ -1,0 +1,23 @@
+@use '../helpers' as *;
+
+.features {
+
+    background-position: top center;
+
+    &__inner {
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+
+    &__box {
+        max-width: rem(450);
+        width: 100%;
+    }
+
+    &__header {
+        margin-bottom: rem(30);
+    }
+
+    &__list {}
+}

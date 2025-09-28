@@ -1,0 +1,20 @@
+@use 'helpers' as *;
+
+:root {
+    --font-family: "Open Sans", sans-serif;
+    --second-family: "Bebas Neue", sans-serif;
+    --color-yellow: #FFB548;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-black-rgb: 0 0 0;
+    --color-grey: #979797;
+    --color-dark: #1A1917;
+    --color-bg: #080A0B;
+
+    --border-radius-1: #{rem(4)};
+    --border-radius-2: #{rem(10)};
+
+    --container-width: #{rem(1260)};
+    --container-padding-x: #{rem(15)};
+    --transition-duration: 0.4s;
+}

@@ -1,0 +1,58 @@
+@use '../helpers' as *;
+
+.quotes-card {
+    max-width: rem(450);
+    width: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: var(--border-radius-2);
+    padding: rem(15);
+
+    &:nth-child(odd) {
+        margin-left: auto;
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        column-gap: 10%;
+        margin-bottom: rem(22);
+    }
+
+    &__img {
+        position: relative;
+        border-radius: 50%;
+        box-shadow: rem(8) rem(4) 0 0 var(--color-yellow);
+    }
+
+    &__author {}
+
+    &__author-name {
+        color: var(--color-yellow);
+    }
+
+    &__author-position {
+        opacity: 0.5;
+    }
+
+    &__link {
+        margin-left: auto;
+
+        @include hover {
+            svg path {
+                fill: var(--color-yellow);
+                opacity: 1;
+            }
+        }
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(10);
+
+        time {
+            @include fluid-text(14, 12);
+            opacity: 0.5;
+        }
+    }
+}

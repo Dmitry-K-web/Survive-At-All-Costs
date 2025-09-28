@@ -1,0 +1,18 @@
+@use '../helpers' as *;
+
+.system-req {
+
+
+    &__inner {
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(50);
+        justify-content: space-around;
+    }
+
+    &__header {
+        text-align: center;
+    }
+
+    &__table {}
+}

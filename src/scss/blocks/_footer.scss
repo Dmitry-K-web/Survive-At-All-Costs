@@ -1,0 +1,101 @@
+@use '../helpers' as *;
+
+.footer {
+    background-color: var(--color-bg);
+
+    &__inner {
+
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+        display: grid;
+        grid-template-rows: 4fr 1fr;
+        row-gap: rem(30);
+        padding-bottom: rem(20);
+    }
+
+    &__body {
+        max-width: rem(650);
+        display: flex;
+        flex-direction: column;
+        row-gap: rem(30);
+        align-self: center;
+        justify-self: end;
+
+        @include mobile {
+            max-width: 100%;
+        }
+    }
+
+    &__header {}
+
+    &__body-text {}
+
+    &__form {}
+
+    &__extra {
+        align-self: flex-end;
+        padding-top: rem(20);
+
+        border-top: rem(1) solid var(--color-white);
+        display: flex;
+        justify-content: space-between;
+        gap: rem(15);
+
+        @include mobile {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    &__extra-rights {
+        opacity: 0.5;
+    }
+
+    &__soc1al {
+        display: flex;
+        column-gap: rem(40);
+
+        @include mobile {
+            order: -1;
+        }
+    }
+
+    &__soc1al-item {}
+
+    &__soc1al-link {
+        &--facebook {
+            @include hover {
+                svg path {
+                    fill: blue;
+                }
+            }
+        }
+
+        &--twiter {
+            @include hover {
+                svg path {
+                    fill: skyblue;
+                }
+            }
+        }
+
+        &--youtube {
+            @include hover {
+                svg path {
+                    fill: red;
+                }
+            }
+        }
+
+        &--twitch {
+            @include hover {
+                svg path {
+                    fill: purple;
+                }
+            }
+        }
+    }
+
+
+}

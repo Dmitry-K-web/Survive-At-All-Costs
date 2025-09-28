@@ -1,0 +1,72 @@
+@use '../helpers' as *;
+
+.feature-accordeon {
+    position: relative;
+
+
+
+    &__item {
+        --top: #{rem(10)};
+        --margin: #{rem(20)};
+        position: relative;
+        padding-left: rem(30);
+        margin-bottom: var(--margin);
+
+        @include mobile {
+            --top: #{rem(1)};
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            left: rem(8);
+            top: var(--top);
+            @include square(14px);
+            background-color: var(--color-dark);
+            border: rem(2) solid var(--color-white);
+            border-radius: 50%;
+            z-index: 1;
+            transition-duration: var(--transition-duration);
+
+
+        }
+
+        &.open::before {
+            background-color: var(--color-white);
+            border: rem(2) solid var(--color-yellow);
+        }
+
+        &:not(:last-child)::after {
+            content: "";
+            position: absolute;
+            left: rem(14);
+            top: calc(var(--top) + 14px);
+            width: rem(2);
+            height: calc(100% + var(--margin) - 14px);
+            background-color: var(--color-yellow);
+            opacity: 0;
+            transition: opacity var(--transition-duration);
+        }
+
+        &.open::after {
+            opacity: 1;
+        }
+
+        &.open .feature-accordeon__content {
+            max-height: rem(200);
+        }
+    }
+
+
+
+    &__toggle {
+        color: var(--color-yellow);
+        margin-bottom: rem(5);
+    }
+
+    &__content {
+        max-height: 0;
+        overflow-y: hidden;
+        transition: max-height var(--transition-duration) ease;
+    }
+}
